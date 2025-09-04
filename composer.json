@@ -1,0 +1,17 @@
+{
+    "name": "husan/mvc",
+    "description": "This is small mvc project",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Habibulloh",
+            "email": "husanovhabibullohhusanov@gmail.com"
+        }
+    ],
+    "require": {}
+}
