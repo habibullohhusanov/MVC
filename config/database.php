@@ -2,6 +2,7 @@
 
 return [
     "db" => [
+        "type" => "mysql",
         "servername" => "localhost",
         "username" => "root",
         "password" => "root",
